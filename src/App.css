@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f0fff0;
+}
+.navbar {
+  background: #2e8b57;
+  padding: 10px;
+  color: white;
+}
+.navbar button {
+  margin: 0 10px;
+  color: white;
+  background: transparent;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+.product-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.product-card, .cart-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 10px;
+  background: white;
+  width: 200px;
+}
+button {
+  background-color: #2e8b57;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
